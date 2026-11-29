@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Unknown" xml:space="preserve"><value>Сталася непередбачена помилка. Подробиці записано в журнал.</value></data>
+  <data name="FileNotFound" xml:space="preserve"><value>Файл не знайдено: {0}</value></data>
+  <data name="AccessDenied" xml:space="preserve"><value>Немає доступу до файлу: {0}</value></data>
+  <data name="FileInUse" xml:space="preserve"><value>Файл зайнятий іншим процесом: {0}</value></data>
+  <data name="EncodingUndetectable" xml:space="preserve"><value>Не вдалося надійно визначити кодування файлу «{0}». Виберіть кодування вручну.</value></data>
+  <data name="DocumentTooLarge" xml:space="preserve"><value>Документ завеликий. Максимальний розмір для аналізу — {0} МіБ.</value></data>
+  <data name="DocumentEmpty" xml:space="preserve"><value>Документ порожній — аналізувати нічого.</value></data>
+  <data name="NativeLibraryMissing" xml:space="preserve"><value>Не вдалося завантажити нативний двигун TextScope.Native.dll. Переконайтеся, що файл знаходиться поруч із програмою.</value></data>
+  <data name="NativeApiIncompatible" xml:space="preserve"><value>Версія нативного двигуна несумісна з програмою (потрібен API {0}).</value></data>
+  <data name="NativeInvalidArgument" xml:space="preserve"><value>Нативний двигун відхилив запит: неприпустимі аргументи.</value></data>
+  <data name="NativeInvalidUtf8" xml:space="preserve"><value>Текст містить некоректну послідовність UTF-8 і не може бути проаналізований.</value></data>
+  <data name="NativeInvalidOptions" xml:space="preserve"><value>Параметри аналізу неприпустимі. {0}</value></data>
+  <data name="NativeInternalError" xml:space="preserve"><value>Внутрішня помилка нативного двигуна. Спробуйте повторити аналіз.</value></data>
+  <data name="NativeOutOfMemory" xml:space="preserve"><value>Недостатньо пам&apos;яті для виконання аналізу.</value></data>
+  <data name="SaveFailed" xml:space="preserve"><value>Не вдалося зберегти файл: {0}</value></data>
+  <data name="LoadFailed" xml:space="preserve"><value>Не вдалося прочитати файл: {0}</value></data>
+  <data name="ExportFailed" xml:space="preserve"><value>Не вдалося експортувати звіт: {0}</value></data>
+  <data name="HistorySaveFailed" xml:space="preserve"><value>Не вдалося зберегти історію аналізів.</value></data>
+  <data name="SettingsSaveFailed" xml:space="preserve"><value>Не вдалося зберегти налаштування.</value></data>
+  <data name="SettingsCorrupted" xml:space="preserve"><value>Файл налаштувань пошкоджено. Відновлено стандартні значення. Резервна копія: {0}</value></data>
+  <data name="HistoryCorrupted" xml:space="preserve"><value>Файл історії пошкоджено. Історію очищено. Резервна копія: {0}</value></data>
+  <data name="OutOfMemory" xml:space="preserve"><value>Недостатньо пам&apos;яті для виконання операції.</value></data>
+  <data name="OperationCancelled" xml:space="preserve"><value>Операцію скасовано.</value></data>
+  <data name="StopWordsLoadFailed" xml:space="preserve"><value>Не вдалося завантажити список стоп-слів для мови «{0}». Аналіз буде виконано без виключення стоп-слів.</value></data>
+  <data name="AnalysisInProgress" xml:space="preserve"><value>Аналіз уже виконується. Дочекайтеся завершення поточного аналізу.</value></data>
+</root>

@@ -1,0 +1,15 @@
+## Build output
+bin/
+obj/
+artifacts/
+publish/
+*.user
+*.suo
+.vs/
+.vscode/
+*.log
+TestResults/
+## vcpkg manifest install output (restored by tools/bootstrap-vcpkg.ps1)
+src/TextScope.Native/vcpkg_installed/
+## Archives produced by tools/pack.ps1
+dist/

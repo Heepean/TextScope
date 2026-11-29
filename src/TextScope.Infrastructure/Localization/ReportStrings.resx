@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ReportTitleFormat" xml:space="preserve"><value>{0} {1} — отчёт об анализе текста</value></data>
+  <data name="ReportAnalyzedAt" xml:space="preserve"><value>Дата и время анализа</value></data>
+  <data name="ReportDocument" xml:space="preserve"><value>Документ</value></data>
+  <data name="ReportPath" xml:space="preserve"><value>Путь</value></data>
+  <data name="ReportEngine" xml:space="preserve"><value>Движок</value></data>
+  <data name="ReportDuration" xml:space="preserve"><value>Длительность анализа</value></data>
+  <data name="ReportParameters" xml:space="preserve"><value>Параметры анализа</value></data>
+  <data name="ReportTopN" xml:space="preserve"><value>Top N</value></data>
+  <data name="ReportMinimumFrequency" xml:space="preserve"><value>Минимальная частота</value></data>
+  <data name="ReportExcludeStopWords" xml:space="preserve"><value>Исключать стоп-слова</value></data>
+  <data name="ReportStopWordLanguage" xml:space="preserve"><value>Язык стоп-слов</value></data>
+  <data name="ReportReadingSpeed" xml:space="preserve"><value>Скорость чтения</value></data>
+  <data name="ReportLocale" xml:space="preserve"><value>Локаль сегментации</value></data>
+  <data name="ReportStatistics" xml:space="preserve"><value>Общая статистика</value></data>
+  <data name="ReportCharacters" xml:space="preserve"><value>Символы (Unicode scalar values)</value></data>
+  <data name="ReportCharactersNoWhitespace" xml:space="preserve"><value>Символы без пробельных символов</value></data>
+  <data name="ReportWords" xml:space="preserve"><value>Слова (ICU word boundaries)</value></data>
+  <data name="ReportLines" xml:space="preserve"><value>Логические строки</value></data>
+  <data name="ReportParagraphs" xml:space="preserve"><value>Абзацы</value></data>
+  <data name="ReportSentences" xml:space="preserve"><value>Предложения (оценка)</value></data>
+  <data name="ReportAverageWordLength" xml:space="preserve"><value>Средняя длина слова</value></data>
+  <data name="ReportReadingTime" xml:space="preserve"><value>Время чтения, мин</value></data>
+  <data name="ReportTokens" xml:space="preserve"><value>Токенов в частотной таблице</value></data>
+  <data name="ReportFrequencyTitle" xml:space="preserve"><value>Частота слов (Top {0})</value></data>
+  <data name="ReportNoData" xml:space="preserve"><value>(нет данных: документ пуст или все слова отфильтрованы)</value></data>
+  <data name="ReportHeaderRank" xml:space="preserve"><value>#</value></data>
+  <data name="ReportHeaderWord" xml:space="preserve"><value>Слово</value></data>
+  <data name="ReportHeaderCount" xml:space="preserve"><value>Кол-во</value></data>
+  <data name="ReportHeaderPercent" xml:space="preserve"><value>%</value></data>
+  <data name="ReportFullWord" xml:space="preserve"><value>(полное слово: {0})</value></data>
+  <data name="ReportFooter" xml:space="preserve"><value>Отчёт создан TextScope. Показатель «Предложения (оценка)» — приблизительный: используется ICU sentence break iterator.</value></data>
+  <data name="ReportYes" xml:space="preserve"><value>да</value></data>
+  <data name="ReportNo" xml:space="preserve"><value>нет</value></data>
+  <data name="ReportNone" xml:space="preserve"><value>—</value></data>
+  <data name="ReportWordsPerMinute" xml:space="preserve"><value>слов/мин</value></data>
+</root>

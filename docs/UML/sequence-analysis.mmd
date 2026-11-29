@@ -1,0 +1,38 @@
+%% TextScope 1.0.0 — последовательность анализа
+sequenceDiagram
+    autonumber
+    actor User
+    participant VM as AnalysisViewModel
+    participant AS as TextAnalysisService
+    participant SW as StopWordProvider
+    participant NA as NativeTextAnalyzer
+    participant DLL as TextScope.Native.dll
+    participant ICU as ICU4C
+    participant HS as HistoryService
+    participant Repo as JsonHistoryRepository
+
+    User->>VM: нажимает «Анализировать» (F5)
+    VM->>VM: IsBusy = true, StatusMessage = «Выполняется анализ…»
+    VM->>AS: AnalyzeAsync(text, options, document, ct)
+    AS->>AS: лимит 50 MiB, Clamp(), TryValidate()
+    alt стоп-слова включены
+        AS->>SW: GetStopWordsAsync(language)
+        SW-->>AS: список слов (JSON-ресурс)
+    end
+    AS->>AS: WaitAsync(0) — защита от параллельного запуска
+    AS->>NA: AnalyzeAsync(text, effectiveOptions, ct)
+    NA->>NA: Task.Run (CPU-bound)
+    NA->>NA: UTF-8 bytes + JSON опций
+    NA->>DLL: ts_analyze_utf8(input, len, options, len, &out, &len)
+    DLL->>ICU: BreakIterator(word/sentence), Normalizer2, foldCase
+    ICU-->>DLL: сегменты и свойства
+    DLL-->>NA: JSON результата (allocated buffer)
+    NA->>NA: Marshal.Copy → strict UTF-8 → System.Text.Json
+    NA->>DLL: ts_free_buffer(out) (finally)
+    NA-->>AS: TextAnalysisResult (статистика, Top N, engine info, duration)
+    AS->>HS: AddAsync(AnalysisHistoryEntry)
+    HS->>Repo: SaveAsync(entries ≤ 100) — атомарная запись
+    Repo-->>HS: ok / TextScopeException(HistorySaveFailed) → лог, анализ не падает
+    AS-->>VM: результат
+    VM->>VM: карточки, таблица, IsAnalysisStale = false, статус «Анализ завершён»
+    VM-->>User: статистика и частота слов

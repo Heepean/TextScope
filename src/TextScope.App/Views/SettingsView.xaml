@@ -1,0 +1,152 @@
+<UserControl x:Class="TextScope.App.Views.SettingsView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:loc="clr-namespace:TextScope.App.Localization"
+             FontFamily="{DynamicResource UiFontFamily}" Background="Transparent">
+    <ScrollViewer VerticalScrollBarVisibility="Auto" Padding="0,0,6,0">
+        <StackPanel Margin="18,16,18,18" MaxWidth="900" HorizontalAlignment="Left">
+
+            <TextBlock Text="{Binding Status}" Style="{StaticResource Caption}" Margin="2,0,0,12" />
+
+            <!-- Appearance -->
+            <Border Style="{StaticResource Card}" Margin="0,0,0,12">
+                <StackPanel>
+                    <TextBlock Text="{x:Static loc:Strings.SettingsAppearance}"
+                               Style="{StaticResource SectionHeader}" />
+
+                    <Grid Margin="0,4,0,10">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="240" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Text="{x:Static loc:Strings.SettingsTheme}" VerticalAlignment="Center" />
+                        <ComboBox Grid.Column="1" ItemsSource="{Binding Themes}"
+                                  SelectedItem="{Binding SelectedTheme, Mode=TwoWay}"
+                                  DisplayMemberPath="Label" MaxWidth="320" HorizontalAlignment="Left"
+                                  MinWidth="220" />
+                    </Grid>
+
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="240" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Text="{x:Static loc:Strings.SettingsFontSize}" VerticalAlignment="Center" />
+                        <StackPanel Grid.Column="1" Orientation="Horizontal">
+                            <Slider Width="280" Minimum="11" Maximum="32" TickFrequency="1" IsSnapToTickEnabled="True"
+                                    Value="{Binding FontSize, Mode=TwoWay}" VerticalAlignment="Center"
+                                    SmallChange="1" LargeChange="2" />
+                            <TextBlock Text="{Binding FontSizeDisplay}" Margin="10,0,0,0" VerticalAlignment="Center"
+                                       FontWeight="SemiBold" MinWidth="28" />
+                        </StackPanel>
+                    </Grid>
+                </StackPanel>
+            </Border>
+
+            <!-- Analysis -->
+            <Border Style="{StaticResource Card}" Margin="0,0,0,12">
+                <StackPanel>
+                    <TextBlock Text="{x:Static loc:Strings.SettingsAnalysis}"
+                               Style="{StaticResource SectionHeader}" />
+
+                    <Grid Margin="0,4,0,10">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="240" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Text="{x:Static loc:Strings.SettingsTopCount}" VerticalAlignment="Center" />
+                        <StackPanel Grid.Column="1" Orientation="Horizontal">
+                            <Slider Width="280" Minimum="5" Maximum="100" TickFrequency="1" IsSnapToTickEnabled="True"
+                                    Value="{Binding TopCount, Mode=TwoWay}" VerticalAlignment="Center" />
+                            <TextBlock Text="{Binding TopCountDisplay}" Margin="10,0,0,0" VerticalAlignment="Center"
+                                       FontWeight="SemiBold" MinWidth="28" />
+                        </StackPanel>
+                    </Grid>
+
+                    <Grid Margin="0,0,0,10">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="240" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Text="{x:Static loc:Strings.SettingsMinimumFrequency}"
+                                   VerticalAlignment="Center" />
+                        <StackPanel Grid.Column="1" Orientation="Horizontal">
+                            <Slider Width="280" Minimum="1" Maximum="20" TickFrequency="1" IsSnapToTickEnabled="True"
+                                    Value="{Binding MinimumFrequency, Mode=TwoWay}" VerticalAlignment="Center" />
+                            <TextBlock Text="{Binding MinimumFrequencyDisplay}" Margin="10,0,0,0"
+                                       VerticalAlignment="Center" FontWeight="SemiBold" MinWidth="28" />
+                        </StackPanel>
+                    </Grid>
+
+                    <Grid Margin="0,0,0,10">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="240" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Text="{x:Static loc:Strings.SettingsReadingSpeed}" VerticalAlignment="Center" />
+                        <StackPanel Grid.Column="1" Orientation="Horizontal">
+                            <Slider Width="280" Minimum="50" Maximum="1000" TickFrequency="10"
+                                    IsSnapToTickEnabled="True" Value="{Binding ReadingSpeed, Mode=TwoWay}"
+                                    VerticalAlignment="Center" />
+                            <TextBlock Text="{Binding ReadingSpeedDisplay}" Margin="10,0,0,0"
+                                       VerticalAlignment="Center" FontWeight="SemiBold" MinWidth="36" />
+                        </StackPanel>
+                    </Grid>
+
+                    <Grid Margin="0,0,0,10">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="240" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Text="{x:Static loc:Strings.SettingsStopWordLanguage}"
+                                   VerticalAlignment="Center" />
+                        <ComboBox Grid.Column="1" ItemsSource="{Binding Languages}"
+                                  SelectedItem="{Binding SelectedLanguage, Mode=TwoWay}"
+                                  DisplayMemberPath="Label" MaxWidth="320" HorizontalAlignment="Left"
+                                  MinWidth="220" />
+                    </Grid>
+
+                    <CheckBox Content="{x:Static loc:Strings.SettingsExcludeStopWords}"
+                              IsChecked="{Binding ExcludeStopWords, Mode=TwoWay}" Margin="0,4,0,10" />
+
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="240" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Text="{x:Static loc:Strings.SettingsCsvDelimiter}" VerticalAlignment="Center" />
+                        <ComboBox Grid.Column="1" ItemsSource="{Binding Delimiters}"
+                                  SelectedItem="{Binding SelectedDelimiter, Mode=TwoWay}"
+                                  DisplayMemberPath="Label" MaxWidth="320" HorizontalAlignment="Left"
+                                  MinWidth="220" />
+                    </Grid>
+                </StackPanel>
+            </Border>
+
+            <!-- Privacy -->
+            <Border Style="{StaticResource Card}" Margin="0,0,0,12">
+                <StackPanel>
+                    <TextBlock Text="{x:Static loc:Strings.SettingsPrivacy}"
+                               Style="{StaticResource SectionHeader}" />
+                    <CheckBox Content="{x:Static loc:Strings.SettingsStorePath}"
+                              IsChecked="{Binding StoreDocumentPathInHistory, Mode=TwoWay}" />
+                    <TextBlock Text="{x:Static loc:Strings.SettingsStorePathHint}" Style="{StaticResource Caption}"
+                               Margin="26,6,0,0" />
+                    <Separator />
+                    <TextBlock Text="{x:Static loc:Strings.AboutDataFolder}" Style="{StaticResource Caption}" />
+                    <TextBlock Text="{Binding DataFolder}" TextWrapping="Wrap" FontFamily="{DynamicResource MonoFontFamily}"
+                               FontSize="12" Margin="0,2,0,8" />
+                    <Button Content="{x:Static loc:Strings.CommandOpenDataFolder}" Style="{StaticResource SubtleButton}"
+                            HorizontalAlignment="Left" Command="{Binding OpenDataFolderCommand}" />
+                </StackPanel>
+            </Border>
+
+            <StackPanel Orientation="Horizontal" Margin="0,4,0,0">
+                <Button Content="{x:Static loc:Strings.CommandSaveSettings}" Style="{StaticResource AccentButton}"
+                        Command="{Binding SaveCommand}" />
+                <Button Content="{x:Static loc:Strings.CommandResetSettings}" Style="{StaticResource SubtleButton}"
+                        Margin="8,0,0,0" Command="{Binding ResetCommand}" />
+            </StackPanel>
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>

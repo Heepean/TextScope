@@ -1,0 +1,18 @@
+{
+  "language": "es",
+  "name": "Español",
+  "source": "Hand-curated list of common Spanish function words authored for the TextScope project.",
+  "license": "MIT (TextScope project)",
+  "words": [
+    "el", "la", "los", "las", "un", "una", "unos", "unas", "de", "del", "al", "a", "en", "por", "para", "con",
+    "sin", "sobre", "entre", "hasta", "desde", "y", "o", "pero", "sino", "porque", "que", "quien", "quienes",
+    "cual", "cuales", "como", "cuando", "donde", "si", "no", "ni", "también", "mas", "más", "menos", "muy",
+    "ya", "aún", "todavía", "siempre", "nunca", "todo", "todos", "toda", "todas", "otro", "otra", "otros",
+    "otras", "este", "esta", "estos", "estas", "ese", "esa", "esos", "esas", "mi", "mis", "tu", "tus", "su",
+    "sus", "nuestro", "nuestra", "nuestros", "nuestras", "yo", "él", "ella", "nosotros", "vosotros", "ellos",
+    "ellas", "me", "te", "se", "nos", "os", "le", "les", "lo", "ser", "es", "son", "era", "eran", "fue",
+    "fueron", "estar", "está", "están", "estaba", "estaban", "hay", "había", "han", "ha", "he", "has", "hemos",
+    "tener", "tiene", "tienen", "tenía", "hacer", "hace", "hacen", "hizo", "poder", "puede", "pueden", "podía",
+    "deber", "debe", "deben", "querer", "quiere", "quieren"
+  ]
+}

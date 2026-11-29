@@ -1,0 +1,75 @@
+%% TextScope 1.0.0 — component diagram
+flowchart TB
+    subgraph Presentation["TextScope.App (WPF, MVVM)"]
+        MW[MainWindow]
+        AV[AnalysisView]
+        HV[HistoryView]
+        SV[SettingsView]
+        AB[AboutView]
+        MVM[MainViewModel + page view models]
+        DLG[WpfDialogService]
+        THEME[ThemeService / Themes]
+        LOC[Strings.resx, Strings.uk.resx, UiCulture]
+        CLI[CliRunner --selftest / --analyze]
+    end
+
+    subgraph Application["TextScope.Application"]
+        TAS[TextAnalysisService]
+        DS[DocumentService]
+        HS[HistoryService]
+        SS[SettingsService]
+        RS[ReportService]
+        WSS[WordSearchService]
+        ERR[ErrorMessages ru/uk]
+    end
+
+    subgraph Core["TextScope.Core"]
+        MODELS[Models / AnalysisRules / AppCulture]
+        ABS[Abstractions]
+    end
+
+    subgraph Infra["TextScope.Infrastructure"]
+        NTA[NativeTextAnalyzer + NativeApi]
+        TFS[TextFileService + AtomicFile]
+        JSONR[Json repositories + DTOs]
+        EXP[Txt/Csv exporters + ReportStrings]
+        SWP[StopWordProvider + JSON packs]
+        LOG[FileLogger / SystemClock / AppDataPaths]
+    end
+
+    subgraph Native["TextScope.Native.dll (C++20, x64)"]
+        ABI[TextScopeApi C ABI]
+        ENGINE[AnalysisEngine]
+        ICU[[ICU4C 79.1 runtime DLLs]]
+        JSONCPP[[nlohmann/json]]
+    end
+
+    DATA[(%LocalAppData%\TextScope\settings.json, history.json, logs)]
+    TXT[[Пользовательские TXT и отчёты]]
+
+    AV --> MVM
+    MVM --> TAS
+    MVM --> HS
+    MVM --> SS
+    MVM --> WSS
+    MVM --> RS
+    CLI --> TAS
+    Presentation --> Application
+    Presentation --> Infra
+    Application --> Core
+    Infra --> Core
+    TAS --> NTA
+    DS --> TFS
+    HS --> JSONR
+    SS --> JSONR
+    RS --> EXP
+    TAS --> SWP
+    Infra --> LOG
+    NTA -->|P/Invoke cdecl UTF-8| ABI
+    ABI --> ENGINE
+    ENGINE --> ICU
+    ABI --> JSONCPP
+    JSONR --> DATA
+    LOG --> DATA
+    TFS --> TXT
+    EXP --> TXT

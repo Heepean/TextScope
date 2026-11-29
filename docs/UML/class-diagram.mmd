@@ -1,0 +1,133 @@
+%% TextScope 1.0.0 — class diagram (упрощённо, ключевые типы)
+classDiagram
+    direction LR
+
+    class AnalysisViewModel {
+        +string Text
+        +TextAnalysisResult Result
+        +bool IsAnalysisStale
+        +ICommand AnalyzeCommand
+        +ICommand ExportTxtCommand
+        +ICommand SearchCommand
+    }
+    class MainViewModel {
+        +ObservableCollection~NavigationItemViewModel~ Pages
+        +NavigationItemViewModel SelectedPage
+        +ICommand ToggleThemeCommand
+        +InitializeAsync()
+    }
+    class SettingsViewModel
+    class HistoryViewModel
+    class AboutViewModel
+
+    class TextAnalysisService {
+        +AnalyzeAsync(text, options, document, ct) TextAnalysisResult
+    }
+    class DocumentService {
+        +Current TextDocument
+        +ReplaceWithFileAsync(path, forced, ct)
+        +SaveAsAsync(path, ct)
+    }
+    class HistoryService {
+        +LoadAsync(ct)
+        +AddAsync(entry, ct)
+        +ClearAsync(ct)
+    }
+    class SettingsService {
+        +Current AppSettings
+        +LoadAsync(ct)
+        +SaveAsync(settings, ct)
+    }
+    class ReportService
+    class WordSearchService {
+        +Search(text, request) WordSearchResult
+        +FindNextIndex(result, caret) int
+    }
+
+    class ITextAnalyzer
+    class ITextFileService
+    class IHistoryRepository
+    class ISettingsRepository
+    class IReportExporter
+    class IStopWordProvider
+    class IAppLogger
+    class IClock
+
+    class NativeTextAnalyzer {
+        +EngineInfo NativeEngineInfo
+        +AnalyzeAsync(text, options, ct)
+    }
+    class NativeApi {
+        <<P/Invoke>>
+        +ts_analyze_utf8()
+        +ts_get_api_version()
+        +ts_get_engine_info()
+        +ts_free_buffer()
+    }
+    class TextFileService
+    class JsonHistoryRepository
+    class JsonSettingsRepository
+    class TxtReportExporter
+    class CsvReportExporter
+    class StopWordProvider
+
+    class AnalysisEngine {
+        <<C++>>
+        +Analyze(utf8, options) AnalysisResult
+    }
+    class TextTokenizer {
+        <<C++>>
+        +ForEachWord(text, locale, cb)
+    }
+    class WordFrequencyAnalyzer {
+        <<C++>>
+        +Analyze(text, locale, settings) Outcome
+    }
+    class TextStatisticsCalculator
+    class SentenceAnalyzer
+    class ParagraphAnalyzer
+    class JsonSerializer {
+        <<C++>>
+        +ParseOptions(bytes) AnalysisOptions
+        +SerializeResult(result) string
+    }
+    class TextScopeApi {
+        <<C ABI>>
+    }
+
+    MainViewModel --> AnalysisViewModel
+    MainViewModel --> SettingsViewModel
+    MainViewModel --> HistoryViewModel
+    MainViewModel --> AboutViewModel
+    AnalysisViewModel --> TextAnalysisService
+    AnalysisViewModel --> DocumentService
+    AnalysisViewModel --> ReportService
+    AnalysisViewModel --> WordSearchService
+    HistoryViewModel --> HistoryService
+    SettingsViewModel --> SettingsService
+
+    TextAnalysisService --> ITextAnalyzer
+    TextAnalysisService --> IStopWordProvider
+    TextAnalysisService --> HistoryService
+    DocumentService --> ITextFileService
+    HistoryService --> IHistoryRepository
+    SettingsService --> ISettingsRepository
+    ReportService --> IReportExporter
+
+    ITextAnalyzer <|.. NativeTextAnalyzer
+    ITextFileService <|.. TextFileService
+    IHistoryRepository <|.. JsonHistoryRepository
+    ISettingsRepository <|.. JsonSettingsRepository
+    IReportExporter <|.. TxtReportExporter
+    IReportExporter <|.. CsvReportExporter
+    IStopWordProvider <|.. StopWordProvider
+
+    NativeTextAnalyzer --> NativeApi : P/Invoke
+    NativeApi --> TextScopeApi : cdecl UTF-8
+    TextScopeApi --> AnalysisEngine
+    AnalysisEngine --> TextTokenizer
+    AnalysisEngine --> TextStatisticsCalculator
+    AnalysisEngine --> WordFrequencyAnalyzer
+    AnalysisEngine --> SentenceAnalyzer
+    AnalysisEngine --> ParagraphAnalyzer
+    TextScopeApi --> JsonSerializer

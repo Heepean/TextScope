@@ -1,0 +1,16 @@
+{
+  "language": "fr",
+  "name": "Français",
+  "source": "Hand-curated list of common French function words authored for the TextScope project.",
+  "license": "MIT (TextScope project)",
+  "words": [
+    "le", "la", "les", "un", "une", "des", "du", "de", "d", "et", "ou", "mais", "si", "donc", "or", "ni",
+    "car", "que", "qui", "quoi", "dont", "où", "quand", "comme", "pour", "par", "sur", "sous", "dans", "avec",
+    "sans", "chez", "entre", "vers", "contre", "depuis", "pendant", "avant", "après", "est", "sont", "était",
+    "étaient", "être", "avoir", "a", "ont", "avait", "avaient", "ai", "as", "avons", "avez", "je", "tu", "il",
+    "elle", "on", "nous", "vous", "ils", "elles", "me", "te", "se", "moi", "toi", "lui", "leur", "leurs", "mon",
+    "ma", "mes", "ton", "ta", "tes", "son", "sa", "ses", "notre", "nos", "votre", "vos", "ce", "cet", "cette",
+    "ces", "celui", "celle", "ceux", "celles", "ne", "pas", "plus", "moins", "très", "aussi", "encore", "déjà",
+    "toujours", "jamais", "tout", "tous", "toute", "toutes", "bien", "mal", "peu", "beaucoup", "ici", "là"
+  ]
+}

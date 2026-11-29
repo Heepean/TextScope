@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="ReportTitleFormat" xml:space="preserve"><value>{0} {1} — звіт про аналіз тексту</value></data>
+  <data name="ReportAnalyzedAt" xml:space="preserve"><value>Дата й час аналізу</value></data>
+  <data name="ReportDocument" xml:space="preserve"><value>Документ</value></data>
+  <data name="ReportPath" xml:space="preserve"><value>Шлях</value></data>
+  <data name="ReportEngine" xml:space="preserve"><value>Двигун</value></data>
+  <data name="ReportDuration" xml:space="preserve"><value>Тривалість аналізу</value></data>
+  <data name="ReportParameters" xml:space="preserve"><value>Параметри аналізу</value></data>
+  <data name="ReportTopN" xml:space="preserve"><value>Top N</value></data>
+  <data name="ReportMinimumFrequency" xml:space="preserve"><value>Мінімальна частота</value></data>
+  <data name="ReportExcludeStopWords" xml:space="preserve"><value>Виключати стоп-слова</value></data>
+  <data name="ReportStopWordLanguage" xml:space="preserve"><value>Мова стоп-слів</value></data>
+  <data name="ReportReadingSpeed" xml:space="preserve"><value>Швидкість читання</value></data>
+  <data name="ReportLocale" xml:space="preserve"><value>Локаль сегментації</value></data>
+  <data name="ReportStatistics" xml:space="preserve"><value>Загальна статистика</value></data>
+  <data name="ReportCharacters" xml:space="preserve"><value>Символи (Unicode scalar values)</value></data>
+  <data name="ReportCharactersNoWhitespace" xml:space="preserve"><value>Символи без пробільних символів</value></data>
+  <data name="ReportWords" xml:space="preserve"><value>Слова (ICU word boundaries)</value></data>
+  <data name="ReportLines" xml:space="preserve"><value>Логічні рядки</value></data>
+  <data name="ReportParagraphs" xml:space="preserve"><value>Абзаци</value></data>
+  <data name="ReportSentences" xml:space="preserve"><value>Речення (оцінка)</value></data>
+  <data name="ReportAverageWordLength" xml:space="preserve"><value>Середня довжина слова</value></data>
+  <data name="ReportReadingTime" xml:space="preserve"><value>Час читання, хв</value></data>
+  <data name="ReportTokens" xml:space="preserve"><value>Токенів у таблиці частот</value></data>
+  <data name="ReportFrequencyTitle" xml:space="preserve"><value>Частота слів (Top {0})</value></data>
+  <data name="ReportNoData" xml:space="preserve"><value>(немає даних: документ порожній або всі слова відфільтровано)</value></data>
+  <data name="ReportHeaderRank" xml:space="preserve"><value>#</value></data>
+  <data name="ReportHeaderWord" xml:space="preserve"><value>Слово</value></data>
+  <data name="ReportHeaderCount" xml:space="preserve"><value>К-сть</value></data>
+  <data name="ReportHeaderPercent" xml:space="preserve"><value>%</value></data>
+  <data name="ReportFullWord" xml:space="preserve"><value>(повне слово: {0})</value></data>
+  <data name="ReportFooter" xml:space="preserve"><value>Звіт створено TextScope. Показник «Речення (оцінка)» — приблизний: використовується ICU sentence break iterator.</value></data>
+  <data name="ReportYes" xml:space="preserve"><value>так</value></data>
+  <data name="ReportNo" xml:space="preserve"><value>ні</value></data>
+  <data name="ReportNone" xml:space="preserve"><value>—</value></data>
+  <data name="ReportWordsPerMinute" xml:space="preserve"><value>слів/хв</value></data>
+</root>

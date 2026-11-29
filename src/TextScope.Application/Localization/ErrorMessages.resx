@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Unknown" xml:space="preserve">
+    <value>Произошла непредвиденная ошибка. Подробности записаны в журнал.</value>
+  </data>
+  <data name="FileNotFound" xml:space="preserve">
+    <value>Файл не найден: {0}</value>
+  </data>
+  <data name="AccessDenied" xml:space="preserve">
+    <value>Нет доступа к файлу: {0}</value>
+  </data>
+  <data name="FileInUse" xml:space="preserve">
+    <value>Файл занят другим процессом: {0}</value>
+  </data>
+  <data name="EncodingUndetectable" xml:space="preserve">
+    <value>Не удалось надёжно определить кодировку файла «{0}». Выберите кодировку вручную.</value>
+  </data>
+  <data name="DocumentTooLarge" xml:space="preserve">
+    <value>Документ слишком большой. Максимальный размер для анализа — {0} МиБ.</value>
+  </data>
+  <data name="DocumentEmpty" xml:space="preserve">
+    <value>Документ пуст — анализировать нечего.</value>
+  </data>
+  <data name="NativeLibraryMissing" xml:space="preserve">
+    <value>Не удалось загрузить нативный движок TextScope.Native.dll. Убедитесь, что файл находится рядом с приложением.</value>
+  </data>
+  <data name="NativeApiIncompatible" xml:space="preserve">
+    <value>Версия нативного движка несовместима с приложением (требуется API {0}).</value>
+  </data>
+  <data name="NativeInvalidArgument" xml:space="preserve">
+    <value>Нативный движок отклонил запрос: недопустимые аргументы.</value>
+  </data>
+  <data name="NativeInvalidUtf8" xml:space="preserve">
+    <value>Текст содержит некорректную последовательность UTF-8 и не может быть проанализирован.</value>
+  </data>
+  <data name="NativeInvalidOptions" xml:space="preserve">
+    <value>Параметры анализа недопустимы. {0}</value>
+  </data>
+  <data name="NativeInternalError" xml:space="preserve">
+    <value>Внутренняя ошибка нативного движка. Попробуйте повторить анализ.</value>
+  </data>
+  <data name="NativeOutOfMemory" xml:space="preserve">
+    <value>Недостаточно памяти для выполнения анализа.</value>
+  </data>
+  <data name="SaveFailed" xml:space="preserve">
+    <value>Не удалось сохранить файл: {0}</value>
+  </data>
+  <data name="LoadFailed" xml:space="preserve">
+    <value>Не удалось прочитать файл: {0}</value>
+  </data>
+  <data name="ExportFailed" xml:space="preserve">
+    <value>Не удалось экспортировать отчёт: {0}</value>
+  </data>
+  <data name="HistorySaveFailed" xml:space="preserve">
+    <value>Не удалось сохранить историю анализов.</value>
+  </data>
+  <data name="SettingsSaveFailed" xml:space="preserve">
+    <value>Не удалось сохранить настройки.</value>
+  </data>
+  <data name="SettingsCorrupted" xml:space="preserve">
+    <value>Файл настроек повреждён. Восстановлены значения по умолчанию. Резервная копия: {0}</value>
+  </data>
+  <data name="HistoryCorrupted" xml:space="preserve">
+    <value>Файл истории повреждён. История очищена. Резервная копия: {0}</value>
+  </data>
+  <data name="OutOfMemory" xml:space="preserve">
+    <value>Недостаточно памяти для выполнения операции.</value>
+  </data>
+  <data name="OperationCancelled" xml:space="preserve">
+    <value>Операция отменена.</value>
+  </data>
+  <data name="StopWordsLoadFailed" xml:space="preserve">
+    <value>Не удалось загрузить список стоп-слов для языка «{0}». Анализ будет выполнен без исключения стоп-слов.</value>
+  </data>
+  <data name="AnalysisInProgress" xml:space="preserve">
+    <value>Анализ уже выполняется. Дождитесь завершения текущего анализа.</value>
+  </data>
+</root>

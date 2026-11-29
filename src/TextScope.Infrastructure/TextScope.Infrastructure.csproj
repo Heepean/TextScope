@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>TextScope.Infrastructure</RootNamespace>
+    <AssemblyName>TextScope.Infrastructure</AssemblyName>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\TextScope.Core\TextScope.Core.csproj" />
+    <ProjectReference Include="..\TextScope.Application\TextScope.Application.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\StopWords\*.json" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="TextScope.IntegrationTests" />
+  </ItemGroup>
+</Project>

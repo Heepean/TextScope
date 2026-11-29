@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="AppTitle" xml:space="preserve"><value>TextScope</value></data>
+  <data name="AppSubtitle" xml:space="preserve"><value>Аналізатор текстових документів</value></data>
+  <data name="NavAnalysis" xml:space="preserve"><value>Аналіз</value></data>
+  <data name="NavHistory" xml:space="preserve"><value>Історія</value></data>
+  <data name="NavSettings" xml:space="preserve"><value>Налаштування</value></data>
+  <data name="NavAbout" xml:space="preserve"><value>Про програму</value></data>
+  <data name="NavAnalysisDescription" xml:space="preserve"><value>Текст, статистика й частота слів</value></data>
+  <data name="NavHistoryDescription" xml:space="preserve"><value>Останні 100 аналізів</value></data>
+  <data name="NavSettingsDescription" xml:space="preserve"><value>Тема, шрифт і параметри аналізу</value></data>
+  <data name="NavAboutDescription" xml:space="preserve"><value>Версія, технології та ліцензії</value></data>
+  <data name="CommandNew" xml:space="preserve"><value>Новий</value></data>
+  <data name="CommandOpen" xml:space="preserve"><value>Відкрити</value></data>
+  <data name="CommandSave" xml:space="preserve"><value>Зберегти</value></data>
+  <data name="CommandSaveAs" xml:space="preserve"><value>Зберегти як</value></data>
+  <data name="CommandExport" xml:space="preserve"><value>Експорт</value></data>
+  <data name="CommandExportTxt" xml:space="preserve"><value>Експорт у TXT</value></data>
+  <data name="CommandExportCsv" xml:space="preserve"><value>Експорт у CSV</value></data>
+  <data name="CommandAnalyze" xml:space="preserve"><value>Аналізувати</value></data>
+  <data name="CommandCancel" xml:space="preserve"><value>Скасувати</value></data>
+  <data name="CommandClearResults" xml:space="preserve"><value>Очистити результати</value></data>
+  <data name="CommandResetEditor" xml:space="preserve"><value>Скинути редактор</value></data>
+  <data name="CommandRefresh" xml:space="preserve"><value>Оновити</value></data>
+  <data name="CommandDelete" xml:space="preserve"><value>Видалити</value></data>
+  <data name="CommandClearHistory" xml:space="preserve"><value>Очистити історію</value></data>
+  <data name="CommandSaveSettings" xml:space="preserve"><value>Зберегти налаштування</value></data>
+  <data name="CommandResetSettings" xml:space="preserve"><value>Скинути до стандартних</value></data>
+  <data name="CommandOpenDataFolder" xml:space="preserve"><value>Відкрити теку даних</value></data>
+  <data name="CommandFindNext" xml:space="preserve"><value>Далі</value></data>
+  <data name="CommandFindPrevious" xml:space="preserve"><value>Назад</value></data>
+  <data name="EditorDocument" xml:space="preserve"><value>Документ</value></data>
+  <data name="EditorEncoding" xml:space="preserve"><value>Кодування</value></data>
+  <data name="EditorModified" xml:space="preserve"><value>Є незбережені зміни</value></data>
+  <data name="EditorSaved" xml:space="preserve"><value>Зміни збережено</value></data>
+  <data name="EditorPlaceholder" xml:space="preserve"><value>Введіть або вставте текст, відкрийте TXT-файл чи перетягніть його у вікно…</value></data>
+  <data name="EditorDropHint" xml:space="preserve"><value>Перетягніть TXT-файл у вікно, щоб відкрити його</value></data>
+  <data name="EditorCharCount" xml:space="preserve"><value>Символів у редакторі: {0}</value></data>
+  <data name="NoDocumentName" xml:space="preserve"><value>Без назви</value></data>
+  <data name="ResultsTitle" xml:space="preserve"><value>Результати аналізу</value></data>
+  <data name="ResultsEmptyTitle" xml:space="preserve"><value>Аналіз ще не виконувався</value></data>
+  <data name="ResultsEmptyHint" xml:space="preserve"><value>Натисніть «Аналізувати», щоб обчислити статистику й частоту слів. Аналіз виконує нативний двигун на C++ (ICU).</value></data>
+  <data name="ResultsStale" xml:space="preserve"><value>Текст змінено після аналізу — результати застаріли.</value></data>
+  <data name="ResultsStaleAction" xml:space="preserve"><value>Повторити аналіз</value></data>
+  <data name="ResultsStatistics" xml:space="preserve"><value>Статистика</value></data>
+  <data name="ResultsFrequency" xml:space="preserve"><value>Частота слів</value></data>
+  <data name="ResultsFrequencyEmpty" xml:space="preserve"><value>Немає даних: документ порожній або всі слова відфільтровано.</value></data>
+  <data name="ResultsFrequencyHint" xml:space="preserve"><value>Top {0} · Мінімальна частота {1} · Токенів: {2}</value></data>
+  <data name="ResultsSentencesNote" xml:space="preserve"><value>Речення — оцінка ICU sentence break iterator.</value></data>
+  <data name="StatCharacters" xml:space="preserve"><value>Символи</value></data>
+  <data name="StatCharactersNoWhitespace" xml:space="preserve"><value>Без пробілів</value></data>
+  <data name="StatWords" xml:space="preserve"><value>Слова</value></data>
+  <data name="StatLines" xml:space="preserve"><value>Рядки</value></data>
+  <data name="StatParagraphs" xml:space="preserve"><value>Абзаци</value></data>
+  <data name="StatSentences" xml:space="preserve"><value>Речення (оцінка)</value></data>
+  <data name="StatAverageWordLength" xml:space="preserve"><value>Середня довжина слова</value></data>
+  <data name="StatReadingTime" xml:space="preserve"><value>Час читання, хв</value></data>
+  <data name="ColumnRank" xml:space="preserve"><value>#</value></data>
+  <data name="ColumnWord" xml:space="preserve"><value>Слово</value></data>
+  <data name="ColumnCount" xml:space="preserve"><value>Кількість</value></data>
+  <data name="ColumnPercentage" xml:space="preserve"><value>Відсоток</value></data>
+  <data name="SearchPlaceholder" xml:space="preserve"><value>Пошук слова в документі…</value></data>
+  <data name="SearchMatchCase" xml:space="preserve"><value>Враховувати регістр</value></data>
+  <data name="SearchWholeWord" xml:space="preserve"><value>Ціле слово</value></data>
+  <data name="SearchSubstring" xml:space="preserve"><value>Підрядок</value></data>
+  <data name="SearchNoMatches" xml:space="preserve"><value>Збігів не знайдено</value></data>
+  <data name="SearchMatches" xml:space="preserve"><value>Знайдено збігів: {0}</value></data>
+  <data name="SearchEmptyQuery" xml:space="preserve"><value>Введіть запит для пошуку</value></data>
+  <data name="SearchCurrentMatch" xml:space="preserve"><value>Збіг {0} з {1}</value></data>
+  <data name="SearchNote" xml:space="preserve"><value>Пошук шукає підрядок або ціле слово в тексті й не збігається з правилами токенізації ICU.</value></data>
+  <data name="HistoryTitle" xml:space="preserve"><value>Історія аналізів</value></data>
+  <data name="HistoryEmptyTitle" xml:space="preserve"><value>Історія порожня</value></data>
+  <data name="HistoryEmptyHint" xml:space="preserve"><value>Кожен виконаний аналіз додає сюди запис. Зберігаються останні 100 записів, текст документа не зберігається.</value></data>
+  <data name="HistoryDetails" xml:space="preserve"><value>Деталі запису</value></data>
+  <data name="HistorySelectHint" xml:space="preserve"><value>Виберіть запис, щоб побачити подробиці.</value></data>
+  <data name="HistoryAnalyzedAt" xml:space="preserve"><value>Дата аналізу</value></data>
+  <data name="HistoryDocument" xml:space="preserve"><value>Документ</value></data>
+  <data name="HistoryPath" xml:space="preserve"><value>Шлях</value></data>
+  <data name="HistoryPathNotStored" xml:space="preserve"><value>не зберігається (налаштування приватності)</value></data>
+  <data name="HistoryWords" xml:space="preserve"><value>Слів</value></data>
+  <data name="HistoryCharacters" xml:space="preserve"><value>Символів</value></data>
+  <data name="HistoryDuration" xml:space="preserve"><value>Тривалість</value></data>
+  <data name="HistoryTopWords" xml:space="preserve"><value>Топ-слова запису</value></data>
+  <data name="HistoryDeleteConfirmTitle" xml:space="preserve"><value>Видалити запис?</value></data>
+  <data name="HistoryDeleteConfirmMessage" xml:space="preserve"><value>Запис буде видалено з історії без можливості відновлення.</value></data>
+  <data name="HistoryClearConfirmTitle" xml:space="preserve"><value>Очистити історію?</value></data>
+  <data name="HistoryClearConfirmMessage" xml:space="preserve"><value>Усі записи історії буде видалено без можливості відновлення.</value></data>
+  <data name="HistoryCount" xml:space="preserve"><value>Записів: {0}</value></data>
+  <data name="SettingsTitle" xml:space="preserve"><value>Налаштування</value></data>
+  <data name="SettingsIntro" xml:space="preserve"><value>Налаштування зберігаються локально в %LocalAppData%\TextScope\settings.json і застосовуються одразу.</value></data>
+  <data name="SettingsAppearance" xml:space="preserve"><value>Оформлення</value></data>
+  <data name="SettingsAnalysis" xml:space="preserve"><value>Параметри аналізу</value></data>
+  <data name="SettingsPrivacy" xml:space="preserve"><value>Приватність</value></data>
+  <data name="SettingsTheme" xml:space="preserve"><value>Тема</value></data>
+  <data name="SettingsFontSize" xml:space="preserve"><value>Розмір шрифту редактора</value></data>
+  <data name="SettingsTopCount" xml:space="preserve"><value>Top N слів</value></data>
+  <data name="SettingsMinimumFrequency" xml:space="preserve"><value>Мінімальна частота</value></data>
+  <data name="SettingsReadingSpeed" xml:space="preserve"><value>Швидкість читання, слів/хв</value></data>
+  <data name="SettingsStopWordLanguage" xml:space="preserve"><value>Мова стоп-слів</value></data>
+  <data name="SettingsExcludeStopWords" xml:space="preserve"><value>Виключати стоп-слова з таблиці частот</value></data>
+  <data name="SettingsCsvDelimiter" xml:space="preserve"><value>Роздільник CSV</value></data>
+  <data name="SettingsStorePath" xml:space="preserve"><value>Зберігати шлях до документа в історії</value></data>
+  <data name="SettingsStorePathHint" xml:space="preserve"><value>За замовчуванням історія зберігає лише ім&apos;я документа. Повний текст не зберігається ніколи.</value></data>
+  <data name="ThemeLight" xml:space="preserve"><value>Світла</value></data>
+  <data name="ThemeDark" xml:space="preserve"><value>Темна</value></data>
+  <data name="CsvComma" xml:space="preserve"><value>Кома ( , )</value></data>
+  <data name="CsvSemicolon" xml:space="preserve"><value>Крапка з комою ( ; )</value></data>
+  <data name="LanguageNone" xml:space="preserve"><value>Без стоп-слів</value></data>
+  <data name="LanguageEnglish" xml:space="preserve"><value>Англійська</value></data>
+  <data name="LanguageUkrainian" xml:space="preserve"><value>Українська</value></data>
+  <data name="LanguageRussian" xml:space="preserve"><value>Російська</value></data>
+  <data name="LanguageGerman" xml:space="preserve"><value>Німецька</value></data>
+  <data name="LanguageFrench" xml:space="preserve"><value>Французька</value></data>
+  <data name="LanguageSpanish" xml:space="preserve"><value>Іспанська</value></data>
+  <data name="AboutTitle" xml:space="preserve"><value>Про програму</value></data>
+  <data name="AboutDescription" xml:space="preserve"><value>TextScope — настільний аналізатор текстових документів: статистика, частота слів і пошук. Аналіз виконує власний нативний двигун на C++ з бібліотекою ICU; інтерфейс працює на WPF (.NET 10). Усе працює локально, без мережевих викликів і телеметрії.</value></data>
+  <data name="AboutVersion" xml:space="preserve"><value>Версія</value></data>
+  <data name="AboutEngine" xml:space="preserve"><value>Нативний двигун</value></data>
+  <data name="AboutUnicode" xml:space="preserve"><value>Unicode</value></data>
+  <data name="AboutTechnologies" xml:space="preserve"><value>Технології</value></data>
+  <data name="AboutLicenses" xml:space="preserve"><value>Сторонні компоненти та ліцензії</value></data>
+  <data name="AboutDataFolder" xml:space="preserve"><value>Тека даних</value></data>
+  <data name="AboutLogFile" xml:space="preserve"><value>Діагностичний журнал</value></data>
+  <data name="DialogErrorTitle" xml:space="preserve"><value>Помилка</value></data>
+  <data name="DialogInfoTitle" xml:space="preserve"><value>Повідомлення</value></data>
+  <data name="DialogConfirmTitle" xml:space="preserve"><value>Підтвердження</value></data>
+  <data name="DialogOk" xml:space="preserve"><value>OK</value></data>
+  <data name="DialogCancel" xml:space="preserve"><value>Скасувати</value></data>
+  <data name="DialogYes" xml:space="preserve"><value>Так</value></data>
+  <data name="DialogNo" xml:space="preserve"><value>Ні</value></data>
+  <data name="DialogUnsavedTitle" xml:space="preserve"><value>Незбережені зміни</value></data>
+  <data name="DialogUnsavedMessage" xml:space="preserve"><value>Документ «{0}» містить незбережені зміни. Зберегти їх?</value></data>
+  <data name="DialogUnsavedSave" xml:space="preserve"><value>Зберегти</value></data>
+  <data name="DialogUnsavedDiscard" xml:space="preserve"><value>Не зберігати</value></data>
+  <data name="DialogResetEditorTitle" xml:space="preserve"><value>Скинути редактор?</value></data>
+  <data name="DialogResetEditorMessage" xml:space="preserve"><value>Текст у редакторі буде очищено. Незбережені зміни буде втрачено.</value></data>
+  <data name="DialogEncodingTitle" xml:space="preserve"><value>Не вдалося визначити кодування</value></data>
+  <data name="DialogEncodingMessage" xml:space="preserve"><value>Файл «{0}» не містить BOM і не є коректним UTF-8. Виберіть кодування для відкриття — нижче показано фрагмент тексту в кожному варіанті.</value></data>
+  <data name="DialogEncodingOpen" xml:space="preserve"><value>Відкрити</value></data>
+  <data name="DialogClearResultsTitle" xml:space="preserve"><value>Очистити результати?</value></data>
+  <data name="DialogClearResultsMessage" xml:space="preserve"><value>Результати аналізу буде приховано. Текст документа не зміниться.</value></data>
+  <data name="Encoding.Utf8NoBom" xml:space="preserve"><value>UTF-8 (без BOM)</value></data>
+  <data name="Encoding.Utf8Bom" xml:space="preserve"><value>UTF-8 (з BOM)</value></data>
+  <data name="Encoding.Utf16Le" xml:space="preserve"><value>UTF-16 LE</value></data>
+  <data name="Encoding.Utf16Be" xml:space="preserve"><value>UTF-16 BE</value></data>
+  <data name="Encoding.Utf8WithReplacement" xml:space="preserve"><value>UTF-8 із заміною помилок</value></data>
+  <data name="Encoding.Ansi" xml:space="preserve"><value>Windows-1251</value></data>
+  <data name="StatusReady" xml:space="preserve"><value>Готово</value></data>
+  <data name="StatusAnalyzing" xml:space="preserve"><value>Виконується аналіз…</value></data>
+  <data name="StatusAnalysisDone" xml:space="preserve"><value>Аналіз завершено за {0} мс</value></data>
+  <data name="StatusAnalysisCancelled" xml:space="preserve"><value>Аналіз скасовано (нативний виклик уже завершувався)</value></data>
+  <data name="StatusOpening" xml:space="preserve"><value>Відкриття файлу…</value></data>
+  <data name="StatusOpened" xml:space="preserve"><value>Файл відкрито: {0}</value></data>
+  <data name="StatusSaved" xml:space="preserve"><value>Файл збережено: {0}</value></data>
+  <data name="StatusSaving" xml:space="preserve"><value>Збереження…</value></data>
+  <data name="StatusExported" xml:space="preserve"><value>Звіт збережено: {0}</value></data>
+  <data name="StatusExportCancelled" xml:space="preserve"><value>Експорт скасовано</value></data>
+  <data name="StatusSettingsSaved" xml:space="preserve"><value>Налаштування збережено</value></data>
+  <data name="StatusHistoryCleared" xml:space="preserve"><value>Історію очищено</value></data>
+  <data name="StatusEntryDeleted" xml:space="preserve"><value>Запис видалено</value></data>
+  <data name="StatusResultsCleared" xml:space="preserve"><value>Результати очищено</value></data>
+  <data name="StatusEditorReset" xml:space="preserve"><value>Редактор очищено</value></data>
+  <data name="StatusNoDocument" xml:space="preserve"><value>Новий документ</value></data>
+  <data name="StatusSearchNavigated" xml:space="preserve"><value>Збіг {0} з {1}</value></data>
+  <data name="OpenTxtFilter" xml:space="preserve"><value>Текстові файли (*.txt)|*.txt|Усі файли (*.*)|*.*</value></data>
+  <data name="ExportTxtFilter" xml:space="preserve"><value>Звіт TXT (*.txt)|*.txt</value></data>
+  <data name="ExportCsvFilter" xml:space="preserve"><value>Таблиця CSV (*.csv)|*.csv</value></data>
+  <data name="SaveTxtFilter" xml:space="preserve"><value>Текст (*.txt)|*.txt|Усі файли (*.*)|*.*</value></data>
+  <data name="TooltipAnalyze" xml:space="preserve"><value>Аналізувати текст (F5)</value></data>
+  <data name="TooltipNew" xml:space="preserve"><value>Новий документ (Ctrl+N)</value></data>
+  <data name="TooltipOpen" xml:space="preserve"><value>Відкрити TXT (Ctrl+O)</value></data>
+  <data name="TooltipSave" xml:space="preserve"><value>Зберегти (Ctrl+S)</value></data>
+  <data name="TooltipSaveAs" xml:space="preserve"><value>Зберегти як (Ctrl+Shift+S)</value></data>
+  <data name="TooltipExport" xml:space="preserve"><value>Експорт звіту (Ctrl+E)</value></data>
+  <data name="TooltipSearch" xml:space="preserve"><value>Пошук у документі (Ctrl+F)</value></data>
+  <data name="TooltipTheme" xml:space="preserve"><value>Перемкнути світлу й темну тему</value></data>
+  <data name="BusyStatus" xml:space="preserve"><value>Виконується операція…</value></data>
+  <data name="DialogResetSettingsTitle" xml:space="preserve"><value>Скинути налаштування?</value></data>
+  <data name="DialogResetSettingsMessage" xml:space="preserve"><value>Усі налаштування буде повернуто до стандартних значень.</value></data>
+  <data name="DialogClose" xml:space="preserve"><value>Закрити</value></data>
+  <data name="ErrorOnlyTxt" xml:space="preserve"><value>Можна відкрити лише текстовий файл із розширенням .txt.</value></data>
+  <data name="ColumnComponent" xml:space="preserve"><value>Компонент</value></data>
+  <data name="ColumnVersion" xml:space="preserve"><value>Версія</value></data>
+  <data name="ColumnLicense" xml:space="preserve"><value>Ліцензія</value></data>
+  <data name="ColumnUsage" xml:space="preserve"><value>Використання</value></data>
+  <data name="RuntimeLabel" xml:space="preserve"><value>Середовище виконання</value></data>
+  <data name="Unavailable" xml:space="preserve"><value>недоступно</value></data>
+  <data name="MillisecondsSuffix" xml:space="preserve"><value>мс</value></data>
+  <data name="OptionsSummaryFormat" xml:space="preserve"><value>Top {0} · мін. частота {1} · {2}</value></data>
+  <data name="TechWpf" xml:space="preserve"><value>WPF · .NET 10 (net10.0-windows) · C# 13</value></data>
+  <data name="TechNative" xml:space="preserve"><value>Нативний двигун C++20 (TextScope.Native.dll, x64)</value></data>
+  <data name="TechInterop" xml:space="preserve"><value>P/Invoke + стабільний C ABI, UTF-8 буфери з явною довжиною</value></data>
+  <data name="TechIcu" xml:space="preserve"><value>ICU4C — сегментація слів і речень Unicode, нормалізація, case folding</value></data>
+  <data name="TechJson" xml:space="preserve"><value>nlohmann/json — JSON-контракт між C# і C++</value></data>
+  <data name="TechMvvm" xml:space="preserve"><value>MVVM без сторонніх фреймворків, DI через Microsoft.Extensions.DependencyInjection</value></data>
+  <data name="TechStorage" xml:space="preserve"><value>Локальне зберігання: JSON-файли в %LocalAppData%\TextScope</value></data>
+  <data name="SettingsLanguage" xml:space="preserve"><value>Мова інтерфейсу</value></data>
+  <data name="LanguageSystem" xml:space="preserve"><value>Як у системі</value></data>
+  <data name="LanguageRestartRequired" xml:space="preserve"><value>Мову інтерфейсу буде змінено після перезапуску програми.</value></data>
+  <data name="DialogRestartTitle" xml:space="preserve"><value>Перезапустити програму?</value></data>
+  <data name="DialogRestartMessage" xml:space="preserve"><value>Щоб застосувати нову мову інтерфейсу, програму буде перезапущено.</value></data>
+  <data name="CommandRestartNow" xml:space="preserve"><value>Перезапустити</value></data>
+  <data name="UntitledDocumentName" xml:space="preserve"><value>Без назви {0}</value></data>
+</root>

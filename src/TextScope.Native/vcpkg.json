@@ -1,0 +1,14 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg.schema.json",
+  "name": "textscope-native",
+  "version": "1.0.0",
+  "description": "TextScope native analysis engine dependencies.",
+  "builtin-baseline": "ba33ef1a2fb3c6519e819cd767bb8fd1677f1323",
+  "dependencies": [
+    {
+      "name": "icu",
+      "default-features": true
+    },
+    "nlohmann-json"
+  ]
+}

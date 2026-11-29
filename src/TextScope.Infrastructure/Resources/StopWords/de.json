@@ -1,0 +1,17 @@
+{
+  "language": "de",
+  "name": "Deutsch",
+  "source": "Hand-curated list of common German function words authored for the TextScope project.",
+  "license": "MIT (TextScope project)",
+  "words": [
+    "der", "die", "das", "den", "dem", "des", "ein", "eine", "einer", "eines", "einem", "einen", "und", "oder",
+    "aber", "wenn", "dann", "als", "auch", "nicht", "kein", "keine", "mit", "von", "zu", "zum", "zur", "auf",
+    "aus", "bei", "für", "durch", "gegen", "ohne", "um", "über", "unter", "vor", "nach", "zwischen", "hinter",
+    "neben", "an", "in", "im", "am", "ist", "sind", "war", "waren", "sein", "seine", "seinen", "seinem",
+    "seiner", "hat", "haben", "hatte", "hatten", "wird", "werden", "wurde", "wurden", "kann", "können",
+    "konnte", "muss", "müssen", "soll", "sollen", "will", "wollen", "ich", "du", "er", "sie", "es", "wir",
+    "ihr", "mich", "mir", "dich", "dir", "sich", "uns", "euch", "mein", "dein", "unser", "euer", "dieser",
+    "diese", "dieses", "diesen", "hier", "dort", "wo", "was", "wer", "wie", "warum", "weil", "dass", "da",
+    "so", "nur", "noch", "schon", "sehr", "mehr", "man", "doch", "ja", "nein"
+  ]
+}
