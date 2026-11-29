@@ -29,9 +29,17 @@
 
 ### Готовая сборка
 
-```
-publish\win-x64\TextScope.exe            — приложение (self-contained, .NET не нужен)
-TextScope-1.0.0-x64-Setup.exe            — установщик (Inno Setup)
+| Путь | Что это |
+|---|---|
+| `publish\win-x64\TextScope.exe` | приложение (self-contained, .NET устанавливать не нужно) |
+| `dist\TextScope-1.0.0-x64-Setup.exe` | установщик Inno Setup (без прав администратора) |
+| `dist\TextScope_Windows_x64.zip` | архив готовой папки публикации + установщик |
+| `dist\TextScope_Source.zip` | архив исходного кода |
+
+Релиз с этими файлами: **<https://github.com/Heepean/TextScope/releases/tag/v1.0.0>**
+
+```powershell
+TextScope.exe --selftest   # проверка движка: TextScope.Native 1.0.0 (API 1), ICU 79.1
 ```
 
 Приложение не требует прав администратора. Данные: `%LocalAppData%\TextScope\`
