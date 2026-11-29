@@ -57,6 +57,7 @@ public sealed class HistoryViewModel : PageViewModel
     private readonly HistoryService _historyService;
     private readonly IDialogService _dialogs;
     private readonly IAppLogger _logger;
+    private readonly System.Windows.Threading.Dispatcher _dispatcher;
     private HistoryEntryViewModel? _selectedEntry;
 
     public HistoryViewModel(HistoryService historyService, IDialogService dialogs, IAppLogger logger)
@@ -65,12 +66,15 @@ public sealed class HistoryViewModel : PageViewModel
         _historyService = historyService;
         _dialogs = dialogs;
         _logger = logger;
+        /* Captured on the constructing (UI) thread: HistoryService raises Changed from the
+           background thread that saved the entry. */
+        _dispatcher = System.Windows.Threading.Dispatcher.CurrentDispatcher;
 
         RefreshCommand = new AsyncRelayCommand(ReloadAsync);
         DeleteCommand = new AsyncRelayCommand(DeleteAsync, () => SelectedEntry is not null);
         ClearCommand = new AsyncRelayCommand(ClearAsync, () => Entries.Count > 0);
 
-        // EXPERIMENT: subscription disabled
+        _historyService.Changed += (_, _) => ReloadFromService();
     }
 
     public ObservableCollection<HistoryEntryViewModel> Entries { get; } = new();
@@ -114,6 +118,14 @@ public sealed class HistoryViewModel : PageViewModel
 
     private void ReloadFromService()
     {
+        /* HistoryService raises Changed from whichever thread saved the entry (the analysis runs
+           off the UI thread), so the observable collection must be touched on the dispatcher. */
+        if (!_dispatcher.CheckAccess())
+        {
+            _ = _dispatcher.BeginInvoke(new Action(ReloadFromService));
+            return;
+        }
+
         var selectedId = _selectedEntry?.Id;
         Entries.Clear();
         foreach (var entry in _historyService.Entries)

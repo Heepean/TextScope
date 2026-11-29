@@ -19,10 +19,12 @@ public static class AppCulture
     /// <summary>Culture used for numbers, dates and messages.</summary>
     public static CultureInfo Formatting { get; set; } = CultureInfo.CurrentCulture;
 
+
     /// <summary>Sets both cultures and the thread defaults.</summary>
     public static void Set(CultureInfo culture)
     {
         ArgumentNullException.ThrowIfNull(culture);
+
         Ui = culture;
         Formatting = culture;
         CultureInfo.DefaultThreadCurrentUICulture = culture;
